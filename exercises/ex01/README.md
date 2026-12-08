@@ -69,7 +69,7 @@ We want you to achieve this through the following objectives:
 - Include and connect a `sap.ui.fl.variants.VariantManagement` for persistency
 
 
->**Remark:** In case you got stuck an any point of the tutorial, you can go to the [exercises folder](https://github.tools.sap/I516182/openui5-P13nify-Everything/tree/main/exercises) and copy the content of the previous exercises' solution folder into the webapp folder and continue from there.
+>**Remark:** In case you got stuck an any point of the tutorial, you can go to the [exercises folder](../) and copy the content of the previous exercises' solution folder into the webapp folder and continue from there.
 
 ## Summary
 
