@@ -14,8 +14,6 @@
     "@typescript-eslint/parser": "^5.62.0",
     "@ui5/cli": "^3.8.0",
     "typescript": "^5.2.2",
-    "ui5-middleware-livereload": "^3.0.2",
     "ui5-tooling-transpile": "^3.3.2"
   }
 }
-
